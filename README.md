@@ -1,3 +1,5 @@
+This is a course on Udemy from eazybytes. I use this repository for practice and learning.
+
 # Event Driven Microservices with CQRS, Saga, Event Sourcing
 
 [![Image](https://github.com/eazybytes/event-driven-microservices/blob/3.3.4/edm.png "Event Driven Microservices with CQRS, Saga, Event Sourcing")](https://www.udemy.com/course/event-driven-microservices-with-cqrs-saga-event-sourcing/?referralCode=C1C67F2C2F541C8F2B96)
@@ -14,12 +16,3 @@ Learn how to develop Event Driven Microservices using Spring Boot, Axon framewor
 * Section 7 - Snapshots in Event sourcing pattern
 * Section 8 - Thank You & Congratulations
 
-## Pre-requisite for the course
-- Good understanding on Java and Spring concepts
-- Good knowledge on Spring Boot, Microservices
-
-## Important Links
-- AxonIQ website - https://www.axoniq.io/
-- AxonIQ Docs - https://docs.axoniq.io/home/
-- RabbitMQ website - https://www.rabbitmq.com
-# event-driven-microservices
